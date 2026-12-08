@@ -1,0 +1,14 @@
+singleton MusicTheme 1.0 MusicTheme.qml
+singleton MusicState 1.0 MusicState.qml
+OrpheusClient 1.0 OrpheusClient.qml
+ArtworkCache 1.0 ArtworkCache.qml
+IslandCenter 1.0 IslandCenter.qml
+CompactPill 1.0 CompactPill.qml
+MusicSearch 1.0 MusicSearch.qml
+AlbumView 1.0 AlbumView.qml
+ArtistView 1.0 ArtistView.qml
+CoverImage 1.0 ui/CoverImage.qml
+IconButton 1.0 ui/IconButton.qml
+MarqueeText 1.0 ui/MarqueeText.qml
+SectionLabel 1.0 ui/SectionLabel.qml
+ResultRow 1.0 ui/ResultRow.qml

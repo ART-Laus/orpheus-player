@@ -21,7 +21,8 @@ typed call through `MusicState` → `orpheus-ipc` → the Orpheus daemon.
 
 ## Requirements
 
-- A Wayland compositor.
+- Hyprland (the popups use `HyprlandFocusGrab` and `hyprctl` for focus and
+  cursor handling).
 - Quickshell.
 - A running Orpheus daemon exposing
   `$XDG_RUNTIME_DIR/orpheus/coordinator.sock`, with `orpheus-ipc` on `PATH`.
